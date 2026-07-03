@@ -1,0 +1,7 @@
+{
+  "name": "se-release-notes-summary",
+  "version": "1.0.0",
+  "description": "Parse Snowflake release notes and generate concise, non-technical summaries of the most exciting updates for Account Executives.",
+  "author": { "name": "Miranda Zachopoulou" },
+  "skills": "skills"
+}
